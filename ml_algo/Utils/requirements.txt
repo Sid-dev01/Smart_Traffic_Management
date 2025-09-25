@@ -1,0 +1,11 @@
+gymnasium>=0.29.0
+numpy>=1.21.0
+traci>=1.15.0
+sumo>=1.15.0
+opencv-python>=4.6.0
+torch>=1.8.0
+torchvision>=0.9.0
+ultralytics>=8.0.0
+tqdm>=4.60.0
+matplotlib>=3.3.0
+scipy>=1.4.1
